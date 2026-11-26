@@ -22,4 +22,4 @@ As lead developer working with the health department's IT team, I built the pati
 
 ## Background
 
-I am a physician by training. Before medicine, I spent about five years evaluating ground-truth data for ranking and recommendation systems for Google and Meta via Appen/Leapforce.
+I am a physician by training. While in med school, I spent about five years evaluating ground-truth data for ranking and recommendation systems for Google and Meta via Appen/Leapforce.
